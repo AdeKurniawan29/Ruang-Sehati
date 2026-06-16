@@ -1,0 +1,1479 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ruang Sehati - Teman Kesehatan Mahasiswa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ========== NAVBAR ========== -->
+    <header class="navbar" id="mainNavbar">
+      <div class="nav-container">
+        <div class="nav-logo" onclick="showPage('home')">
+          <span class="logo-icon">
+            <img src="assets/Group 16.svg" alt="logo" />
+          </span>
+          <span class="logo-text">Ruang Sehati</span>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links" id="navLinks">
+          <a
+            href="#"
+            class="nav-link"
+            data-page="home"
+            onclick="showPage('home', this)"
+            >Home</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="
+              showPage('home', this);
+              scrollToSection('tentang');
+            "
+            >Tentang Kami</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="
+              showPage('home', this);
+              scrollToSection('artikel');
+            "
+            >Artikel Kesehatan</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            data-page="bmi"
+            onclick="showPage('bmi', this)"
+            >Cek BMI</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="
+              showPage('home', this);
+              scrollToSection('mood');
+            "
+            >Mood Tracker</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            data-page="air"
+            onclick="showPage('air', this)"
+            >Kalkulator Air Minum</a
+          >
+          <a
+            href="#"
+            class="nav-link nav-link-outline"
+            data-page="login"
+            onclick="showPage('login', this)"
+            >Daftar</a
+          >
+          <a
+            href="#"
+            class="nav-link nav-link-filled"
+            data-page="login"
+            onclick="showPage('login', this)"
+            >Masuk</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- ========== PAGE: HOME ========== -->
+    <main id="page-home" class="page active">
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="hero-content">
+          <div class="hero-badge">🏥 Teman Kesehatan Mahasiswa</div>
+          <h1 class="hero-title">
+            HALOO TEMAN <span class="hero-highlight">SEHATI</span> !
+          </h1>
+          <p class="hero-sub">Teman Sehat, di Mana Pun Kamu</p>
+          <p class="hero-desc">
+            Platform kesehatan digital yang hadir untuk membantu mahasiswa
+            menjaga kesehatan fisik dan mental melalui akses informasi, edukasi,
+            dan layanan kesehatan yang mudah dijangkau.
+          </p>
+        </div>
+        <div class="hero-visual"></div>
+      </section>
+
+      <!-- Tentang Kami Section -->
+      <section class="section tentang-section" id="tentang">
+        <div class="container">
+          <h2 class="section-title">Tentang Kami</h2>
+          <div class="section-divider"></div>
+          <p class="tentang-text">
+            Ruang Sehati merupakan platform kesehatan digital yang hadir untuk
+            membantu mahasiswa menjaga kesehatan fisik dan mental melalui akses
+            informasi kesehatan yang terpercaya, konten edukatif, serta berbagai
+            fitur kesehatan yang mudah diakses. Platform ini bertujuan
+            meningkatkan kesadaran mahasiswa akan pentingnya kesehatan,
+            mendukung penerapan pola hidup sehat, dan membantu menciptakan
+            keseimbangan antara kehidupan akademik dan kesejahteraan diri.
+          </p>
+        </div>
+      </section>
+
+      <!-- Tahukah Kamu Section -->
+      <section class="section tahukah-section">
+        <div class="container">
+          <h2 class="section-title">Tahukah Kamu?</h2>
+          <div class="section-divider"></div>
+          <div class="tahukah-grid">
+            <div class="tahukah-card">
+              <div class="tahukah-icon">
+                <img src="assets/Group.svg" alt="logo" />
+              </div>
+              <h3>Stress & Produktivitas</h3>
+              <p>
+                Stress yang berkepanjangan dapat menurunkan konsentrasi dan
+                produktivitas saat belajar.
+              </p>
+            </div>
+            <div class="tahukah-card">
+              <div class="tahukah-icon">
+                <img src="assets/Overlay.svg" alt="logo" />
+              </div>
+              <h3>Dehidrasi Ringan</h3>
+              <p>
+                Kurang minum air dapat membuat tubuh mudah lelah dan sulit fokus
+                saat kuliah.
+              </p>
+            </div>
+            <div class="tahukah-card">
+              <div class="tahukah-icon">
+                <img src="assets/Overlay2.svg" alt="logo" />
+              </div>
+              <h3>Nutrisi Seimbang</h3>
+              <p>
+                Pola makan yang seimbang membantu menjaga energi dan daya tahan
+                tubuh sepanjang hari.
+              </p>
+            </div>
+            <div class="tahukah-card">
+              <div class="tahukah-icon">
+                <img src="assets/Group 33.svg" alt="logo" />
+              </div>
+              <h3>Tidur Berkualitas</h3>
+              <p>
+                Tidur yang cukup berperan penting dalam meningkatkan daya ingat
+                dan kemampuan belajar.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fitur Unggulan Section -->
+      <section class="section fitur-section">
+        <div class="container">
+          <h2 class="section-title">Fitur Unggulan</h2>
+          <p class="section-subtitle">
+            Solusi digital untuk memantau perkembangan kesehatanmu setiap hari.
+          </p>
+          <div class="fitur-grid">
+            <div
+              class="fitur-card"
+              onclick="
+                showPage('home');
+                scrollToSection('artikel');
+              "
+            >
+              <div class="fitur-icon">
+                <img src="assets/Buku.svg" alt="logo" />
+              </div>
+              <p>Artikel Kesehatan</p>
+            </div>
+            <div class="fitur-card" onclick="showPage('bmi')">
+              <div class="fitur-icon">
+                <img src="assets/Kalkulator.svg" alt="logo" />
+              </div>
+              <p>BMI Kalkulator</p>
+            </div>
+            <div class="fitur-card" onclick="showPage('air')">
+              <div class="fitur-icon">
+                <img src="assets/Air.svg" alt="logo" />
+              </div>
+              <p>Kalkulator Air Minum</p>
+            </div>
+            <div
+              class="fitur-card"
+              onclick="
+                showPage('home');
+                scrollToSection('mood');
+              "
+            >
+              <div class="fitur-icon">
+                <img src="assets/emote.svg" alt="logo" />
+              </div>
+              <p>Mood Tracker</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Artikel Section -->
+      <section class="section artikel-section" id="artikel">
+        <div class="container">
+          <h2 class="section-title pink">Artikel</h2>
+          <div class="artikel-grid">
+            <a
+              href="https://ayosehat.kemkes.go.id/isi-piringku-kebutuhan-gizi-harian-seimbang"
+              target="_blank"
+              class="artikel-link"
+            >
+              <div class="artikel-card">
+                <div class="artikel-img artikel-img-1">
+                  <img src="assets/piring.jpeg" alt="logo" />
+                </div>
+                <h4>Nutrisi Seimbang</h4>
+                <p>
+                  Panduan pola makan sehat dan pilihan makanan bergizi untuk
+                  menjaga energi dan mendukung aktivitas perkuliahan.
+                </p>
+              </div>
+            </a>
+
+            <a
+              href="https://edukasi.kompas.com/read/2023/01/15/091700171/9-cara-menjaga-kesehatan-mental-bagi-mahasiswa"
+              target="_blank"
+              class="artikel-link"
+            >
+              <div class="artikel-card">
+                <div class="artikel-img artikel-img-2">
+                  <img src="assets/otak.jpeg" alt="logo" />
+                </div>
+                <h4>Kesehatan Mental</h4>
+                <p>
+                  Kenali cara mengelola stress dan menjaga kesehatan mental agar
+                  tetap semangat selama menjalani perkuliahan.
+                </p>
+              </div>
+            </a>
+
+            <a
+              href="https://www.halodoc.com/artikel/manfaat-minum-air-kunci-tubuh-bugar-pikiran-jernih"
+              target="_blank"
+              class="artikel-link"
+            >
+              <div class="artikel-card">
+                <div class="artikel-img artikel-img-3">
+                  <img src="assets/airartikel.jpeg" alt="logo" />
+                </div>
+                <h4>Pentingnya Hidrasi</h4>
+                <p>
+                  Ketahui manfaat mencukupi kebutuhan hidrasi dalam meningkatkan
+                  fokus, konsentrasi, dan kesehatan tubuh.
+                </p>
+              </div>
+            </a>
+
+            <a
+              href="https://hellosehat.com/kebugaran/minimal-aktivitas-fisik-bagi-orang-dewasa/"
+              target="_blank"
+              class="artikel-link"
+            >
+              <div class="artikel-card">
+                <div class="artikel-img artikel-img-4">
+                  <img src="assets/larpag.png" alt="logo" />
+                </div>
+                <h4>Aktivitas Fisik</h4>
+                <p>
+                  Temukan berbagai aktivitas fisik sederhana yang dapat membantu
+                  menjaga kebugaran tubuh di tengah kepadatan kuliah.
+                </p>
+              </div>
+            </a>
+
+            <a
+              href="https://www.alodokter.com/pola-tidur-yang-baik-cara-mudah-mendapatkan-istirahat-berkualitas"
+              target="_blank"
+              class="artikel-link"
+            >
+              <div class="artikel-card">
+                <div class="artikel-img artikel-img-5">
+                  <img src="assets/bobok.png" alt="logo" />
+                </div>
+                <h4>Kualitas Tidur</h4>
+                <p>
+                  Pahami pentingnya tidur yang cukup serta cara meningkatkan
+                  kualitas, produktivitas, dan kesehatan mahasiswa.
+                </p>
+              </div>
+            </a>
+
+            <a
+              href="https://www.siloamhospitals.com/informasi-siloam/artikel/pola-hidup-sehat"
+              target="_blank"
+              class="artikel-link"
+            >
+              <div class="artikel-card">
+                <div class="artikel-img artikel-img-6">
+                  <img src="assets/sehat.png" alt="logo" />
+                </div>
+                <h4>Gaya Hidup Sehat</h4>
+                <p>
+                  Mulailah menerapkan kebiasaan sehari-hari untuk mendukung
+                  kesehatan fisik, mental, dan produktivitas belajar.
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mood Tracker Section -->
+      <section class="section mood-section" id="mood">
+        <div class="container">
+          <h2 class="section-title pink">Mood Tracker</h2>
+          <p class="mood-question">Bagaimana Perasaan Hari Ini?</p>
+          <div class="mood-grid">
+            <button class="mood-btn" onclick="selectMood(this, 'Menangis')">
+              <div class="mood-emoji" style="background: #ff6b6b">
+                <img src="assets/menangis.svg" alt="logo" />
+              </div>
+              <span>Menangis</span>
+            </button>
+            <button class="mood-btn" onclick="selectMood(this, 'Sedih')">
+              <div class="mood-emoji" style="background: #ff9f43">
+                <img src="assets/sedih.svg" alt="logo" />
+              </div>
+              <span>Sedih</span>
+            </button>
+            <button class="mood-btn" onclick="selectMood(this, 'Netral')">
+              <div class="mood-emoji" style="background: #ffc107">
+                <img src="assets/netral.svg" alt="logo" />
+              </div>
+              <span>Netral</span>
+            </button>
+            <button class="mood-btn" onclick="selectMood(this, 'Senang')">
+              <div class="mood-emoji" style="background: #26de81">
+                <img src="assets/senang.svg" alt="logo" />
+              </div>
+              <span>Senang</span>
+            </button>
+            <button class="mood-btn" onclick="selectMood(this, 'Bahagia')">
+              <div class="mood-emoji" style="background: #45aaf2">
+                <img src="assets/bahagia.svg" alt="logo" />
+              </div>
+              <span>Bahagia</span>
+            </button>
+          </div>
+          <div class="mood-result" id="moodResult"></div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-col">
+            <h4>Ruang Sehati</h4>
+            <p>
+              Pendamping Kesehatan Mahasiswa Terpercaya.<br />Melangkah bersama
+              menuju rimba dan selalu menuju digital.
+            </p>
+            <div class="footer-socials"></div>
+          </div>
+          <div class="footer-col">
+            <h4>Menu Utama</h4>
+            <ul>
+              <li><a href="#" onclick="showPage('home')">Beranda</a></li>
+              <li>
+                <a
+                  href="#"
+                  onclick="
+                    showPage('home');
+                    scrollToSection('artikel');
+                  "
+                  >Artikel Kesehatan</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  onclick="
+                    showPage('home');
+                    scrollToSection('mood');
+                  "
+                  >Kesehatan Mental</a
+                >
+              </li>
+              <li><a href="#" onclick="showPage('bmi')">Kalkulator BMI</a></li>
+              <li>
+                <a href="#" onclick="showPage('air')">Kalkulator Air Minum</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Tentang Kami</h4>
+            <ul>
+              <li>
+                <a
+                  href="#"
+                  onclick="
+                    showPage('home');
+                    scrollToSection('tentang');
+                  "
+                  >Deskripsi</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Kontak Info</h4>
+            <p>📍 Fakultas Teknik Universitas Jenderal Soedirman</p>
+            <p>📞 +62 895-3803-66465</p>
+            <p>✉️ ruangsehati@gmail.com</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Ruang Sehati</p>
+          <button class="faq-float-btn" onclick="showPage('faq')">
+            Pojok Bantuan 💬
+          </button>
+        </div>
+      </footer>
+    </main>
+
+    <!-- ========== PAGE: LOGIN ========== -->
+    <main id="page-login" class="page">
+      <div class="auth-wrapper">
+        <!-- Left side -->
+        <div class="auth-left">
+          <div class="auth-logo">Ruang Sehati</div>
+          <div class="auth-left-content">
+            <h2>Hallo !</h2>
+            <h2>Silahkan Login</h2>
+            <h2>Atau Daftar .</h2>
+          </div>
+          <div class="auth-wave"></div>
+        </div>
+        <!-- Right side -->
+        <div class="auth-right">
+          <div class="auth-tabs">
+            <button
+              class="auth-tab active"
+              id="tab-masuk"
+              onclick="switchTab('masuk')"
+            >
+              Masuk
+            </button>
+            <button
+              class="auth-tab"
+              id="tab-daftar"
+              onclick="switchTab('daftar')"
+            >
+              Daftar
+            </button>
+          </div>
+
+          <!-- Form Masuk -->
+          <div id="form-masuk" class="auth-form">
+            <div class="form-group">
+              <input
+                type="email"
+                placeholder="Alamat Email"
+                class="auth-input"
+              />
+            </div>
+            <div class="form-group">
+              <input
+                type="password"
+                placeholder="Password"
+                class="auth-input"
+              />
+            </div>
+            <button class="btn-auth-primary">Masuk</button>
+            <p class="auth-or">Atau</p>
+            <button class="btn-auth-outline">
+              <svg width="20" height="20" viewBox="0 0 24 24">
+                <path
+                  fill="#4285F4"
+                  d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                />
+                <path
+                  fill="#34A853"
+                  d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                />
+                <path
+                  fill="#FBBC05"
+                  d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+                />
+                <path
+                  fill="#EA4335"
+                  d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                />
+              </svg>
+              Masuk Melalui Google
+            </button>
+            <button class="btn-auth-pink">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98l-.09.06c-.22.15-2.18 1.27-2.16 3.79.03 3.02 2.65 4.03 2.68 4.04l-.07.29zM13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"
+                />
+              </svg>
+              Masuk Melalui Apple
+            </button>
+          </div>
+
+          <!-- Form Daftar -->
+          <div id="form-daftar" class="auth-form hidden">
+            <div class="form-group">
+              <input
+                type="text"
+                placeholder="Nama Lengkap"
+                class="auth-input"
+              />
+            </div>
+            <div class="form-group">
+              <input
+                type="email"
+                placeholder="Alamat Email"
+                class="auth-input"
+              />
+            </div>
+            <div class="form-group">
+              <input
+                type="password"
+                placeholder="Password"
+                class="auth-input"
+              />
+            </div>
+            <label class="checkbox-label">
+              <input type="checkbox" /> Saya menyetujui Syarat dan Ketentuan
+            </label>
+            <button class="btn-auth-primary">Daftar</button>
+            <p class="auth-or">Atau</p>
+            <button class="btn-auth-outline">
+              <svg width="20" height="20" viewBox="0 0 24 24">
+                <path
+                  fill="#4285F4"
+                  d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                />
+                <path
+                  fill="#34A853"
+                  d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                />
+                <path
+                  fill="#FBBC05"
+                  d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+                />
+                <path
+                  fill="#EA4335"
+                  d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                />
+              </svg>
+              Masuk Melalui Google
+            </button>
+            <button class="btn-auth-pink">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98l-.09.06c-.22.15-2.18 1.27-2.16 3.79.03 3.02 2.65 4.03 2.68 4.04l-.07.29zM13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"
+                />
+              </svg>
+              Masuk Melalui Apple
+            </button>
+          </div>
+
+          <p class="auth-back">
+            <a href="#" onclick="showPage('home')">← Kembali ke Beranda</a>
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <!-- ========== PAGE: BMI CALCULATOR ========== -->
+    <main id="page-bmi" class="page">
+      <div class="calc-page">
+        <div class="container">
+          <div class="calc-header">
+            <h1 class="calc-title">Kalkulator BMI</h1>
+            <p class="calc-desc">
+              Lacak indeks massa tubuhmu secara akurat untuk memahami komposisi
+              tubuh dan langkah kesehatan yang tepat bagi dirimu.
+            </p>
+          </div>
+
+          <div class="calc-grid">
+            <!-- Input Card -->
+            <div class="calc-card">
+              <h3>Masukkan Data Dirimu</h3>
+              <div class="input-group">
+                <label>Tinggi Badan (cm)</label>
+                <div class="input-with-unit">
+                  <input
+                    type="number"
+                    id="bmiHeight"
+                    placeholder="Contoh: 165"
+                    min="50"
+                    max="250"
+                  />
+                  <span class="unit-badge">cm</span>
+                </div>
+              </div>
+              <div class="input-group">
+                <label>Berat Badan (kg)</label>
+                <div class="input-with-unit">
+                  <input
+                    type="number"
+                    id="bmiWeight"
+                    placeholder="Contoh: 65"
+                    min="10"
+                    max="300"
+                  />
+                  <span class="unit-badge">kg</span>
+                </div>
+              </div>
+              <button class="btn-maroon" onclick="hitungBMI()">
+                Hitung BMI Sekarang
+              </button>
+            </div>
+
+            <!-- Result Card -->
+            <div class="calc-card result-card" id="bmiResultCard">
+              <div class="result-placeholder" id="bmiPlaceholder">
+                <div class="result-icon">
+                  <img src="assets/periksa hasil.svg" alt="logo" />
+                </div>
+                <p>Periksa Hasil Kalkulator BMI Disini</p>
+              </div>
+              <div class="result-content hidden" id="bmiResult">
+                <div class="bmi-number" id="bmiNumber">--</div>
+                <div class="bmi-category" id="bmiCategory">--</div>
+                <div class="bmi-bar-container">
+                  <div class="bmi-bar">
+                    <div class="bmi-marker" id="bmiMarker"></div>
+                    <div class="bmi-segment bmi-kurus">Kurus</div>
+                    <div class="bmi-segment bmi-normal">Normal</div>
+                    <div class="bmi-segment bmi-overweight">Overweight</div>
+                    <div class="bmi-segment bmi-obesitas">Obesitas</div>
+                  </div>
+                </div>
+                <p class="bmi-advice" id="bmiAdvice"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tips Section -->
+          <div class="tips-section">
+            <h3 class="tips-title">Tips Kesehatan Hari Ini</h3>
+            <div class="tips-list">
+              <div class="tip-card">
+                <div class="tip-icon">
+                  <img src="assets/Sepatu.svg" alt="logo" />
+                </div>
+                <div class="tip-text">
+                  <strong>Tips Kesehatan Hari Ini</strong>
+                  <p>
+                    Lakukan aktivitas fisik ringan selama 30 menit setiap hari
+                    untuk menjaga kebugaran tubuh.
+                  </p>
+                </div>
+              </div>
+              <div class="tip-card">
+                <div class="tip-icon">
+                  <img src="assets/dilarang minum.svg" alt="logo" />
+                </div>
+                <div class="tip-text">
+                  <strong>Tips Kesehatan Hari Ini</strong>
+                  <p>Batasi konsumsi minuman manis dan makanan cepat saji.</p>
+                </div>
+              </div>
+              <div class="tip-card">
+                <div class="tip-icon">
+                  <img src="assets/jalan.svg" alt="logo" />
+                </div>
+                <div class="tip-text">
+                  <strong>Tips Kesehatan Hari Ini</strong>
+                  <p>
+                    Luangkan waktu 10-15 menit untuk berjalan kaki atau
+                    melakukan peregangan.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ========== PAGE: AIR MINUM ========== -->
+    <main id="page-air" class="page">
+      <div class="calc-page">
+        <div class="container">
+          <div class="calc-header">
+            <h1 class="calc-title">Kalkulator Air Minum</h1>
+            <p class="calc-desc">
+              Hitung kebutuhan air minum harian yang ideal untuk tubuh Anda.
+            </p>
+          </div>
+
+          <div class="calc-grid">
+            <!-- Input Card -->
+            <div class="calc-card">
+              <h3>1. Data Diri</h3>
+              <div class="air-inputs-row">
+                <div class="input-group">
+                  <label>Berat Badan (kg)</label>
+                  <input
+                    type="number"
+                    id="airWeight"
+                    placeholder=""
+                    min="10"
+                    max="300"
+                    class="air-input"
+                  />
+                </div>
+                <div class="input-group">
+                  <label>Usia</label>
+                  <input
+                    type="number"
+                    id="airAge"
+                    placeholder=""
+                    min="1"
+                    max="120"
+                    class="air-input"
+                  />
+                </div>
+              </div>
+
+              <div class="input-group">
+                <label style="text-align: center; display: block"
+                  >Jenis Kelamin</label
+                >
+                <div class="gender-toggle">
+                  <button
+                    class="gender-btn active"
+                    id="genderLaki"
+                    onclick="selectGender('laki')"
+                  >
+                    Laki-laki
+                  </button>
+                  <button
+                    class="gender-btn"
+                    id="genderPerempuan"
+                    onclick="selectGender('perempuan')"
+                  >
+                    Perempuan
+                  </button>
+                </div>
+              </div>
+
+              <div class="air-inputs-row">
+                <div class="input-group">
+                  <label>Tingkat aktivitas</label>
+                  <select id="airActivity" class="air-select">
+                    <option value="">Pilih Aktivitas</option>
+                    <option value="ringan">Ringan (duduk/kurang gerak)</option>
+                    <option value="sedang">Sedang (aktivitas normal)</option>
+                    <option value="aktif">Aktif (olahraga 3-5x/minggu)</option>
+                    <option value="sangat_aktif">
+                      Sangat Aktif (olahraga berat)
+                    </option>
+                  </select>
+                </div>
+                <div class="input-group">
+                  <label>Kondisi cuaca</label>
+                  <select id="airWeather" class="air-select">
+                    <option value="">Pilih Aktivitas</option>
+                    <option value="sejuk">Sejuk / Dingin</option>
+                    <option value="normal">Normal</option>
+                    <option value="panas">Panas / Terik</option>
+                    <option value="sangat_panas">Sangat Panas</option>
+                  </select>
+                </div>
+              </div>
+
+              <button class="btn-maroon" onclick="hitungAir()">
+                Mulai Hitung
+              </button>
+            </div>
+
+            <!-- Result Card -->
+            <div class="calc-card">
+              <h3>2. Hasil Perhitungan</h3>
+              <div class="air-result-box">
+                <div class="air-main-result" id="airMainResult">-- ml</div>
+                <p class="air-liter" id="airLiter">≈ -- liter per hari</p>
+                <div class="air-gelas-badge" id="airGelas">
+                  Sekitar -- gelas per hari (1 gelas = 250 ml)
+                </div>
+              </div>
+              <div class="air-recommendation">
+                <p class="rec-title">PEMBAGIAN REKOMENDASI</p>
+                <div class="rec-row">
+                  <span>Bangun Tidur</span><span id="recBangun">-- ml</span>
+                </div>
+                <div class="rec-row">
+                  <span>Pagi</span><span id="recPagi">-- ml</span>
+                </div>
+                <div class="rec-row">
+                  <span>Siang</span><span id="recSiang">-- ml</span>
+                </div>
+                <div class="rec-row">
+                  <span>Sore</span><span id="recSore">-- ml</span>
+                </div>
+                <div class="rec-row">
+                  <span>Malam</span><span id="recMalam">-- ml</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tips Section -->
+          <div class="tips-section">
+            <h3 class="tips-title">Tips Kesehatan Hari Ini</h3>
+            <div class="tips-list">
+              <div class="tip-card">
+                <div class="tip-icon">
+                  <img src="assets/sampah.svg" alt="logo" />
+                </div>
+                <div class="tip-text">
+                  <strong>Tips Kesehatan Hari Ini</strong>
+                  <p>
+                    Minum minimal 8 gelas air setiap hari untuk metabolisme
+                    optimal.
+                  </p>
+                </div>
+              </div>
+              <div class="tip-card">
+                <div class="tip-icon">
+                  <img src="assets/buah dan sayur.svg" alt="logo" />
+                </div>
+                <div class="tip-text">
+                  <strong>Tips Kesehatan Hari Ini</strong>
+                  <p>
+                    Konsumsi buah dan sayur setiap hari untuk memenuhi kebutuhan
+                    vitamin dan mineral.
+                  </p>
+                </div>
+              </div>
+              <div class="tip-card">
+                <div class="tip-icon">
+                  <img src="assets/tidur.svg" alt="logo" />
+                </div>
+                <div class="tip-text">
+                  <strong>Tips Kesehatan Hari Ini</strong>
+                  <p>
+                    Pastikan tidur 7-9 jam setiap malam agar konsentrasi dan
+                    daya tahan tubuh tetap terjaga.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ========== PAGE: FAQ / BANTUAN ========== -->
+    <main id="page-faq" class="page">
+      <div class="faq-page">
+        <div class="container">
+          <div class="calc-header">
+            <h1 class="calc-title">Pojok Bantuan Ruang Sehati</h1>
+            <p class="calc-desc">
+              Cari Jawaban kendalamu atau langsung menghubungi kami untuk
+              bantuan lebih lanjut
+            </p>
+          </div>
+
+          <!-- Sub-page: Menu Bantuan -->
+          <div id="faq-menu" class="faq-sub-page">
+            <div class="faq-cards-wrapper">
+              <div class="faq-main-card">
+                <!-- FAQ Card -->
+                <div class="help-card" onclick="showFaqSub('faq-detail')">
+                  <div class="help-card-icon faq-icon-bg">
+                    <img src="assets/Overlay0.svg" alt="logo" />
+                  </div>
+                  <h4>FAQ Kesehatan</h4>
+                  <p>Apa Itu BMI?</p>
+                  <button class="btn-help-pink">BUKA FAQ</button>
+                </div>
+                <!-- Panduan Card -->
+                <div class="help-card" onclick="showFaqSub('panduan-detail')">
+                  <div class="help-card-icon panduan-icon-bg">
+                    <img src="assets/Margin.svg" alt="logo" />
+                  </div>
+                  <h4>Panduan Fitur</h4>
+                  <p>Kendala kamu susah menggunakan fitur kami</p>
+                  <button class="btn-help-pink">BUKA PANDUAN</button>
+                </div>
+                <!-- Hubungi Card -->
+                <div class="help-card" onclick="showFaqSub('kontak-detail')">
+                  <div class="help-card-icon kontak-icon-bg">
+                    <img src="assets/Overlayq.svg" alt="logo" />
+                  </div>
+                  <h4>Hubungi kami</h4>
+                  <p>Silahkan hubungi kami mengenai masukan dan pertanyaan</p>
+                  <button class="btn-help-pink">HUBUNGI KAMI</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-page: FAQ Detail -->
+          <div id="faq-detail" class="faq-sub-page hidden">
+            <button class="btn-back" onclick="showFaqSub('faq-menu')">
+              ← Kembali
+            </button>
+            <div class="detail-wrapper">
+              <div class="detail-icon-header">
+                <div class="detail-icon-bg faq-icon-bg">
+                  <img src="assets/Overlay0.svg" alt="logo" />
+                </div>
+                <h2>FAQ Kesehatan</h2>
+              </div>
+              <div class="faq-item">
+                <div class="faq-icon-left">
+                  <img src="assets/teenyicons_book-solid.svg" alt="logo" />
+                </div>
+                <div class="faq-divider"></div>
+                <div class="faq-content">
+                  <h4>Apa Itu BMI?</h4>
+                  <div class="faq-underline"></div>
+                  <p>
+                    BMI (Body Mass Index) adalah metode untuk mengetahui
+                    kategori berat badan berdasarkan tinggi dan berat badan.
+                  </p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <div class="faq-icon-left">
+                  <img
+                    src="assets/fluent-color_people-team-20.svg"
+                    alt="logo"
+                  />
+                </div>
+                <div class="faq-divider"></div>
+                <div class="faq-content">
+                  <h4>Apakah BMI dapat digunakan untuk semua orang?</h4>
+                  <div class="faq-underline"></div>
+                  <p>
+                    BMI digunakan sebagai indikator umum, namun tidak dapat
+                    menggantikan pemeriksaan kesehatan secara menyeluruh.
+                  </p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <div class="faq-icon-left">
+                  <img src="assets/famicons_water-sharp.svg" alt="logo" />
+                </div>
+                <div class="faq-divider"></div>
+                <div class="faq-content">
+                  <h4>Mengapa kebutuhan air setiap orang berbeda?</h4>
+                  <div class="faq-underline"></div>
+                  <p>
+                    Karena dipengaruhi oleh berat badan, aktivitas fisik, dan
+                    kondisi tubuh masing-masing.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-page: Panduan Detail -->
+          <div id="panduan-detail" class="faq-sub-page hidden">
+            <button class="btn-back" onclick="showFaqSub('faq-menu')">
+              ← Kembali
+            </button>
+            <div class="detail-wrapper">
+              <div class="detail-icon-header">
+                <div class="detail-icon-bg panduan-icon-bg">
+                  <img src="assets/Margin.svg" alt="logo" />
+                </div>
+                <h2>Panduan Fitur</h2>
+              </div>
+              <div class="panduan-grid">
+                <div class="panduan-card">
+                  <div class="panduan-icon">
+                    <img src="assets/Kalkulator.svg" alt="logo" />
+                  </div>
+                  <h4>BMI Calculator</h4>
+                  <ol>
+                    <li>Masukkan tinggi badan.</li>
+                    <li>Masukkan berat badan.</li>
+                    <li>Klik tombol "Hitung".</li>
+                    <li>Hasil BMI dan kategorinya akan ditampilkan.</li>
+                  </ol>
+                </div>
+                <div class="panduan-card">
+                  <div class="panduan-icon">
+                    <img src="assets/Air.svg" alt="logo" />
+                  </div>
+                  <h4>Kalkulator Air Minum</h4>
+                  <ol>
+                    <li>Masukkan berat badan.</li>
+                    <li>Klik tombol "Hitung".</li>
+                    <li>
+                      Sistem akan menampilkan rekomendasi kebutuhan air harian.
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-page: Kontak Detail -->
+          <div id="kontak-detail" class="faq-sub-page hidden">
+            <button class="btn-back" onclick="showFaqSub('faq-menu')">
+              ← Kembali
+            </button>
+            <div class="detail-wrapper kontak-wrapper">
+              <div class="detail-icon-header">
+                <div class="detail-icon-bg kontak-icon-bg">
+                  <img src="assets/Overlayq.svg" alt="logo" />
+                </div>
+                <h2>Hubungi Kami</h2>
+              </div>
+              <p class="kontak-desc">
+                Jika memiliki pertanyaan atau masukan mengenai Ruang Sehati,
+                silakan hubungi kami melalui:
+              </p>
+              <div class="kontak-item">
+                <div class="kontak-icon-box" style="background: #ff69b4">
+                  <img src="assets/Vector1.svg" alt="logo" />
+                </div>
+                <span>ruangsehati@gmail.com</span>
+              </div>
+              <div class="kontak-item">
+                <div class="kontak-icon-box ig-gradient">
+                  <img src="assets/Vector.svg" alt="logo" />
+                </div>
+                <span>@ruangsehati</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      /* ============================================================
+   RUANG SEHATI — Main JavaScript
+   Handles: Navigation, Auth toggle, BMI calc, Air Minum calc,
+            FAQ sub-pages, Mood tracker, Hamburger menu
+   ============================================================ */
+
+      /* ────────────────────────────────────────────────
+   1. NAVIGATION SYSTEM
+   ──────────────────────────────────────────────── */
+
+      /**
+       * Show a page by ID and update navbar active link.
+       * @param {string} pageId - 'home' | 'login' | 'bmi' | 'air' | 'faq'
+       */
+      function showPage(pageId, activeLink = null, options = {}) {
+        // Hide all pages
+        document
+          .querySelectorAll(".page")
+          .forEach((p) => p.classList.remove("active"));
+
+        // Show the requested page
+        const target = document.getElementById("page-" + pageId);
+        if (target) {
+          target.classList.add("active");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        // Update active nav links: reset all first
+        document
+          .querySelectorAll(".nav-link")
+          .forEach((link) => link.classList.remove("active"));
+
+        // Only set active nav state when a real navigation event occurs,
+        // or when fallback can identify the current page link.
+        if (!options.skipNavActive) {
+          if (activeLink && activeLink.classList.contains("nav-link")) {
+            activeLink.classList.add("active");
+          } else {
+            const fallbackLink = document.querySelector(
+              `.nav-link[data-page="${pageId}"]`,
+            );
+            if (fallbackLink) {
+              fallbackLink.classList.add("active");
+            }
+          }
+        }
+
+        // Close mobile menu if open
+        document.getElementById("navLinks").classList.remove("open");
+      }
+
+      /**
+       * Scroll to a section within the home page.
+       * Used for "Tentang Kami", "Artikel", "Mood" links.
+       */
+      function scrollToSection(sectionId) {
+        setTimeout(() => {
+          const el = document.getElementById(sectionId);
+          if (el) {
+            el.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        }, 80);
+      }
+
+      /* ────────────────────────────────────────────────
+   2. HAMBURGER MENU TOGGLE (Mobile)
+   ──────────────────────────────────────────────── */
+      document.getElementById("hamburger").addEventListener("click", () => {
+        document.getElementById("navLinks").classList.toggle("open");
+      });
+
+      /* ────────────────────────────────────────────────
+   3. AUTH TOGGLE (Masuk / Daftar)
+   ──────────────────────────────────────────────── */
+
+      /**
+       * Switch between the "Masuk" and "Daftar" forms.
+       * @param {string} tab - 'masuk' | 'daftar'
+       */
+      function switchTab(tab) {
+        const formMasuk = document.getElementById("form-masuk");
+        const formDaftar = document.getElementById("form-daftar");
+        const tabMasuk = document.getElementById("tab-masuk");
+        const tabDaftar = document.getElementById("tab-daftar");
+
+        if (tab === "masuk") {
+          formMasuk.classList.remove("hidden");
+          formDaftar.classList.add("hidden");
+          tabMasuk.classList.add("active");
+          tabDaftar.classList.remove("active");
+        } else {
+          formDaftar.classList.remove("hidden");
+          formMasuk.classList.add("hidden");
+          tabDaftar.classList.add("active");
+          tabMasuk.classList.remove("active");
+        }
+      }
+
+      /* ────────────────────────────────────────────────
+   4. BMI CALCULATOR
+   ──────────────────────────────────────────────── */
+
+      /**
+       * Calculate BMI from height (cm) and weight (kg).
+       * Formula: BMI = weight / (height/100)^2
+       */
+      function hitungBMI() {
+        const heightInput = document.getElementById("bmiHeight");
+        const weightInput = document.getElementById("bmiWeight");
+
+        const height = parseFloat(heightInput.value);
+        const weight = parseFloat(weightInput.value);
+
+        // Input validation
+        if (!height || !weight || height <= 0 || weight <= 0) {
+          alert("Mohon masukkan tinggi dan berat badan yang valid.");
+          return;
+        }
+
+        if (height < 50 || height > 250) {
+          alert("Tinggi badan harus antara 50 cm dan 250 cm.");
+          return;
+        }
+
+        if (weight < 10 || weight > 300) {
+          alert("Berat badan harus antara 10 kg dan 300 kg.");
+          return;
+        }
+
+        // Calculate BMI
+        const heightM = height / 100;
+        const bmi = weight / (heightM * heightM);
+        const bmiRounded = bmi.toFixed(1);
+
+        // Determine category
+        let category, advice, color;
+
+        if (bmi < 18.5) {
+          category = "Kurus (Underweight)";
+          advice =
+            "BMI kamu menunjukkan berat badan kurang. Tingkatkan asupan kalori bergizi dan konsultasikan dengan dokter atau ahli gizi.";
+          color = "#74b9ff";
+        } else if (bmi < 25) {
+          category = "✅ Normal";
+          advice =
+            "Selamat! BMI kamu berada dalam rentang normal. Pertahankan pola makan sehat dan aktivitas fisik rutin.";
+          color = "#55efc4";
+        } else if (bmi < 30) {
+          category = "⚠️ Overweight";
+          advice =
+            "BMI kamu sedikit di atas normal. Coba perbanyak aktivitas fisik dan perhatikan pola makan harianmu.";
+          color = "#fdcb6e";
+        } else {
+          category = "🔴 Obesitas";
+          advice =
+            "BMI kamu berada dalam kategori obesitas. Sangat disarankan untuk berkonsultasi dengan dokter untuk program penurunan berat badan yang aman.";
+          color = "#e17055";
+        }
+
+        // Update UI
+        document.getElementById("bmiNumber").textContent = bmiRounded;
+        document.getElementById("bmiCategory").textContent = category;
+        document.getElementById("bmiCategory").style.color = color;
+        document.getElementById("bmiAdvice").textContent = advice;
+
+        // Update BMI bar marker (visual indicator)
+        const marker = document.getElementById("bmiMarker");
+        // Map BMI (10–40) to 0–100%
+        const pct = Math.max(0, Math.min(100, ((bmi - 10) / 30) * 100));
+        if (marker) {
+          marker.style.left = pct + "%";
+        }
+
+        // Show result, hide placeholder
+        document.getElementById("bmiPlaceholder").classList.add("hidden");
+        document.getElementById("bmiResult").classList.remove("hidden");
+
+        // Animate the number
+        animateNumber("bmiNumber", bmiRounded);
+      }
+
+      /**
+       * Animate a number from 0 to target value.
+       * @param {string} elId - Element ID
+       * @param {number|string} target - Final value
+       */
+      function animateNumber(elId, target) {
+        const el = document.getElementById(elId);
+        const end = parseFloat(target);
+        const duration = 600;
+        const start = performance.now();
+
+        function step(now) {
+          const elapsed = now - start;
+          const progress = Math.min(elapsed / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3); // ease-out cubic
+          el.textContent = (end * eased).toFixed(1);
+          if (progress < 1) requestAnimationFrame(step);
+          else el.textContent = target;
+        }
+
+        requestAnimationFrame(step);
+      }
+
+      /* ────────────────────────────────────────────────
+   5. AIR MINUM CALCULATOR
+   ──────────────────────────────────────────────── */
+
+      /** Currently selected gender ('laki' | 'perempuan') */
+      let selectedGender = "laki";
+
+      /**
+       * Toggle gender selection UI.
+       * @param {string} gender - 'laki' | 'perempuan'
+       */
+      function selectGender(gender) {
+        selectedGender = gender;
+
+        document
+          .getElementById("genderLaki")
+          .classList.toggle("active", gender === "laki");
+        document
+          .getElementById("genderPerempuan")
+          .classList.toggle("active", gender === "perempuan");
+      }
+
+      /**
+       * Calculate daily water intake.
+       * Base formula: weight × 30 ml
+       * Adjusted by activity level and weather condition.
+       */
+      function hitungAir() {
+        const weight = parseFloat(document.getElementById("airWeight").value);
+        const age = parseFloat(document.getElementById("airAge").value);
+        const activity = document.getElementById("airActivity").value;
+        const weather = document.getElementById("airWeather").value;
+
+        // Input validation
+        if (!weight || weight <= 0) {
+          alert("Mohon masukkan berat badan yang valid.");
+          return;
+        }
+
+        // --- Base calculation (ml) ---
+        let baseWater = weight * 30; // Base: 30 ml per kg
+
+        // Gender adjustment
+        if (selectedGender === "laki") {
+          baseWater *= 1.05; // Men generally need slightly more
+        }
+
+        // Age adjustment
+        if (age) {
+          if (age < 18) baseWater *= 1.1;
+          else if (age > 60) baseWater *= 0.9;
+        }
+
+        // Activity level adjustment
+        const activityMultiplier = {
+          "": 1.0,
+          ringan: 1.0,
+          sedang: 1.1,
+          aktif: 1.2,
+          sangat_aktif: 1.3,
+        };
+        baseWater *= activityMultiplier[activity] || 1.0;
+
+        // Weather adjustment
+        const weatherAdd = {
+          "": 0,
+          sejuk: 0,
+          normal: 0,
+          panas: 300,
+          sangat_panas: 500,
+        };
+        baseWater += weatherAdd[weather] || 0;
+
+        // Round to nearest 50 ml
+        const totalMl = Math.round(baseWater / 50) * 50;
+        const totalL = (totalMl / 1000).toFixed(2);
+        const totalGelas = Math.round(totalMl / 250);
+
+        // --- Distribute across time slots ---
+        // Proportions: Bangun(15%), Pagi(25%), Siang(25%), Sore(20%), Malam(15%)
+        const portions = {
+          bangun: 0.15,
+          pagi: 0.25,
+          siang: 0.25,
+          sore: 0.2,
+          malam: 0.15,
+        };
+
+        const roundTo50 = (v) => Math.round(v / 50) * 50;
+
+        const recs = {
+          bangun: roundTo50(totalMl * portions.bangun),
+          pagi: roundTo50(totalMl * portions.pagi),
+          siang: roundTo50(totalMl * portions.siang),
+          sore: roundTo50(totalMl * portions.sore),
+          malam: roundTo50(totalMl * portions.malam),
+        };
+
+        // --- Update UI ---
+        document.getElementById("airMainResult").textContent =
+          totalMl.toLocaleString("id-ID") + " ml";
+        document.getElementById("airLiter").textContent =
+          "≈ " + totalL + " liter per hari";
+        document.getElementById("airGelas").textContent =
+          "Sekitar " + totalGelas + " gelas per hari (1 gelas = 250 ml)";
+
+        document.getElementById("recBangun").textContent = recs.bangun + " ml";
+        document.getElementById("recPagi").textContent = recs.pagi + " ml";
+        document.getElementById("recSiang").textContent = recs.siang + " ml";
+        document.getElementById("recSore").textContent = recs.sore + " ml";
+        document.getElementById("recMalam").textContent = recs.malam + " ml";
+
+        // Pulse animation on result box
+        const resultBox = document.getElementById("airMainResult");
+        resultBox.style.transform = "scale(1.08)";
+        resultBox.style.color = "#FF1493";
+        setTimeout(() => {
+          resultBox.style.transform = "scale(1)";
+          resultBox.style.color = "";
+        }, 400);
+      }
+
+      /* ────────────────────────────────────────────────
+   6. FAQ SUB-PAGE NAVIGATION
+   ──────────────────────────────────────────────── */
+
+      /**
+       * Show a FAQ sub-page and hide others.
+       * @param {string} subId - 'faq-menu' | 'faq-detail' | 'panduan-detail' | 'kontak-detail'
+       */
+      function showFaqSub(subId) {
+        document
+          .querySelectorAll(".faq-sub-page")
+          .forEach((el) => el.classList.add("hidden"));
+        const target = document.getElementById(subId);
+        if (target) {
+          target.classList.remove("hidden");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      }
+
+      /* ────────────────────────────────────────────────
+   7. MOOD TRACKER
+   ──────────────────────────────────────────────── */
+
+      const moodMessages = {
+        Menangis:
+          "💙 Tidak apa-apa untuk menangis. Istirahatlah dan cerita ke orang yang kamu percaya.",
+        Sedih:
+          "🌸 Kamu sedang sedih, itu wajar. Coba tarik napas dalam dan lakukan hal yang kamu suka.",
+        Netral: "💛 Hari yang biasa itu juga berharga. Tetap semangat ya!",
+        Senang: "💚 Senang mendengarnya! Pertahankan energi positif ini.",
+        Bahagia:
+          "💙 Bahagia banget! Semoga kebahagiaan ini menular ke orang-orang di sekitarmu!",
+      };
+
+      /**
+       * Handle mood selection and show personalized message.
+       * @param {HTMLElement} btn - The clicked button element
+       * @param {string} mood     - Mood label
+       */
+      function selectMood(btn, mood) {
+        // Remove 'selected' from all
+        document
+          .querySelectorAll(".mood-btn")
+          .forEach((b) => b.classList.remove("selected"));
+        btn.classList.add("selected");
+
+        // Display result message
+        const resultEl = document.getElementById("moodResult");
+        resultEl.textContent = moodMessages[mood] || "";
+        resultEl.style.opacity = "0";
+        setTimeout(() => {
+          resultEl.style.opacity = "1";
+        }, 50);
+      }
+
+      /* ────────────────────────────────────────────────
+   8. INIT — run on DOM ready
+   ──────────────────────────────────────────────── */
+      document.addEventListener("DOMContentLoaded", () => {
+        // Show home page by default
+        showPage("home");
+
+        // Add transition style for mood result
+        const moodResult = document.getElementById("moodResult");
+        if (moodResult) {
+          moodResult.style.transition = "opacity 0.3s ease";
+        }
+
+        // Add smooth transition for air result number
+        const airResult = document.getElementById("airMainResult");
+        if (airResult) {
+          airResult.style.transition = "transform 0.4s ease, color 0.4s ease";
+        }
+
+        // Navbar scroll shadow effect
+        window.addEventListener("scroll", () => {
+          const navbar = document.getElementById("mainNavbar");
+          if (window.scrollY > 20) {
+            navbar.style.boxShadow = "0 4px 24px rgba(255,105,180,0.15)";
+          } else {
+            navbar.style.boxShadow = "0 2px 16px rgba(255,105,180,0.08)";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
